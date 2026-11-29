@@ -2667,7 +2667,7 @@
     "id": 314,
     "name": "Super Mario 63",
     "cover": "{COVER_URL}/314.png",
-    "url": "{HTML_URL}/314-fix2.html",
+    "url": "{HTML_URL}/314-fix3.html",
     "author": "Runouw",
     "authorLink": "https://runouw.com/games/"
   },
@@ -6459,7 +6459,7 @@
     "id": 732,
     "name": "64 in 1 NES",
     "cover": "{COVER_URL}/732.png",
-    "url": "{HTML_URL}/732-fix.html",
+    "url": "{HTML_URL}/732-fix2.html",
     "author": "idk",
     "authorLink": "https://www.doperoms.org/roms/nintendo_nes/64-in-1%2520%255Bp1%255D.zip.html/630301/64-in-1%20[p1].zip.html",
     "special": [
@@ -8046,6 +8046,65 @@
     "authorLink": "https://store.steampowered.com/app/376870/Minecraft_Story_Mode_A_Telltale_Games_Series/",
     "special": [
       "port"
+    ]
+  },
+  {
+    "id": 883,
+    "name": "10 Bullets",
+    "cover": "{COVER_URL}/883.png",
+    "url": "{HTML_URL}/883.html",
+    "author": "Michel Gerard",
+    "authorLink": "https://www.kongregate.com/en/games/sushistory/10-bullets",
+    "special": [
+      "flash"
+    ]
+  },
+  {
+    "id": 884,
+    "name": "Pokemon Black",
+    "cover": "{COVER_URL}/884.png",
+    "url": "{HTML_URL}/884.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 885,
+    "name": "Pokemon White",
+    "cover": "{COVER_URL}/885.png",
+    "url": "{HTML_URL}/885.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Black_and_White_Versions",
+    "special": [
+      "emulator", 
+      "nds"
+    ]
+  },
+  {
+    "id": 886,
+    "name": "Mario B3313",
+    "cover": "{COVER_URL}/886.png",
+    "url": "{HTML_URL}/886.html",
+    "author": "B3313 Team",
+    "authorLink": "https://b3313.fandom.com/wiki/Unabandoned_A2_Anniversary_Edition",
+    "special": [
+      "emulator", 
+      "n64"
+    ]
+  },
+  {
+    "id": 887,
+    "name": "Pokemon Crystal",
+    "cover": "{COVER_URL}/887.png",
+    "url": "{HTML_URL}/887.html",
+    "author": "Nintendo",
+    "authorLink": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Crystal_Version",
+    "special": [
+      "emulator", 
+      "gb"
     ]
   }
 ]
